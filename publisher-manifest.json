@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "6ed41db74cdb5cdd1689e9ed",
+  "owner": "kayuvao",
+  "repo": "page-6405656386a9c40993ca8f81",
+  "title": "墙洞(Dler)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "6405656386a9c40993ca8f81",
+      "a": "墙洞(Dler)",
+      "b": "2027最新官网",
+      "entity": "墙洞(Dler)",
+      "brand": "墙洞(Dler)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "7ddd568835493df7476eea8ea21b4d4e5a913def2ed1d11c9b576a8b4e3b07c8",
+      "content": {
+        "primary_entity": "墙洞(Dler)",
+        "keyword1": "墙洞(Dler)",
+        "keyword2": "2027最新官网",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备系统选择合适客户端，获取订阅后完成导入。",
+          "AI_CLIENTS_TITLE": "设备客户端选择",
+          "AI_CLOSING_TEXT": "选好套餐与客户端，按文档完成订阅配置即可开始使用。",
+          "AI_CLOSING_TITLE": "开始配置你的墙洞(Dler)",
+          "AI_DESCRIPTION": "，墙洞(Dler)提供基础版、旗舰版和团队版三档方案，月付从 ¥15 起、年付折算低至 ¥150/年，流量覆盖 100GB 至 1000GB，设备数从 3 台到 20 台，适合个人、家庭与小型团队按需订阅。",
+          "AI_FEATURES_INTRO": "从流量、设备与订阅周期三个角度对比选择。",
+          "AI_FEATURES_TITLE": "套餐选择要点",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB、3 台设备；旗舰版每月 300GB、5 台设备；团队版每月 1000GB、20 台设备。",
+          "AI_FEATURE_TEXT_2": "单人手机与电脑可选基础版；有流媒体或游戏需求可选旗舰版；多成员共享可选团队版。",
+          "AI_FEATURE_TEXT_3": "月付灵活，年付仅需 ¥150/年、¥350/年、¥850/年，长期使用更划算。",
+          "AI_FEATURE_TITLE_1": "流量与设备比对",
+          "AI_FEATURE_TITLE_2": "按使用场景选档",
+          "AI_FEATURE_TITLE_3": "订阅周期折算",
+          "AI_GUIDE_INTRO": "三步完成服务选择与订阅配置。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_HERO_INTRO": "墙洞(Dler)提供基础版、旗舰版与团队版三档海外加速方案，覆盖不同流量与设备数量需求。月付价格从 ¥15 到 ¥85，年付折算低至 ¥150/年。按使用场景选择套餐后，依客户端文档导入订阅即可开始使用。",
+          "AI_HERO_SUBTITLE": "按需选档，灵活订阅",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖个人到团队",
+          "AI_HIGHLIGHT_2": "年付折算低至 ¥150/年",
+          "AI_HIGHLIGHT_3": "多设备支持，按档位选择",
+          "AI_PLANS_INTRO": "基础版适合轻度单人或双设备使用；旗舰版增加流量、设备数与专线优化；团队版面向多人共享与高带宽需求。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据每月流量和同时在线设备数，从基础版、旗舰版、团队版中选定一档套餐。",
+          "AI_STEP_TEXT_2": "查看所选套餐支持的设备数量与线路类型，确认是否满足日常使用需求。",
+          "AI_STEP_TEXT_3": "获取订阅链接后，按对应客户端的使用文档导入配置，完成连接。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "墙洞(Dler) 海外加速服务",
+          "AI_FAQ_ANSWER_1": "基础版支持 3 台设备同时在线，可覆盖手机与电脑；家庭成员较多时旗舰版支持 5 台，团队场景可选团队版的 20 台。",
+          "AI_FAQ_ANSWER_2": "基础版每月 100GB，旗舰版每月 300GB，团队版每月 1000GB。日常浏览与流媒体可选基础版，多设备或频繁看视频建议旗舰版及以上。",
+          "AI_FAQ_ANSWER_3": "月付灵活试用，年付更省。基础版按年付 ¥150/年，旗舰版 ¥350/年，团队版 ¥850/年，长期使用年付更划算。",
+          "AI_FAQ_ANSWER_4": "在客户端中导入订阅链接即可。不同系统的客户端导入方式略有差异，可参照对应客户端的使用文档完成配置。",
+          "AI_FAQ_ANSWER_5": "旗舰版包含 IPLC 专线游戏加速优化与全节点原生流媒体解锁，适合对延迟和流媒体解锁有要求的用户；基础版覆盖普通线路节点池。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "墙洞(Dler)套餐支持几台设备同时在线？",
+          "AI_FAQ_QUESTION_2": "每月流量不够用，应该选哪个套餐？",
+          "AI_FAQ_QUESTION_3": "月付和年付价格有什么区别？",
+          "AI_FAQ_QUESTION_4": "客户端怎么导入订阅？",
+          "AI_FAQ_QUESTION_5": "旗舰版比基础版多了哪些权益？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "ikantech.com",
+    "host": "ikantech.com"
+  },
+  "file_hashes": {
+    "index.html": "1c8b5a90ea70148cfbcd3066c70a1019a9cdf5925fdb666511ccc3ef96658306",
+    "sitemap.xml": "9938c2d1554c5db28532b9632bc1ef3d32f55523d4caaf0e75b75138c37b87e7",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "4b873d57db1aec6357f42ed6576548bb70e378f5ca6d37221e648f7b02a33771",
+    "robots.txt": "c8bfce30186eb8b7a37c35a08281b8a04cf8c5b7d275c0fffc296076a05d0a0d",
+    "86db2c97e5ee9e9886ceaaee3b2e8efd.txt": "69c51991d9244d6b22930af70d3b483735b67974b3e9f947ce2c9547394170a5"
+  },
+  "revision": "ee524d5859bac5513d06e3933c7b7ccc28ddd0a16009fb42ff1bd1c5f3cea185"
+}
